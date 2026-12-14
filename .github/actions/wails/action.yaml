@@ -50,7 +50,7 @@ inputs:
   go-version:
     description: "Version of Go to use"
     required: false
-    default: "1.26.11"
+    default: "1.26.12"
   node-version:
     description: "Node js version"
     required: false
