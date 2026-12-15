@@ -3,7 +3,7 @@ module github.com/inspektor-gadget/ig-desktop
 go 1.26.12
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/google/gnostic-models v0.7.1
 	github.com/google/uuid v1.6.0
 	github.com/gopacket/gopacket v1.8.1
